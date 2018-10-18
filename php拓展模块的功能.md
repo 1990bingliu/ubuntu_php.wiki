@@ -7,6 +7,7 @@
 查看当前启动的php模块指令 `$ php -m`
 
 ```
+[PHP Modules]
 calendar     #
 Core         #
 ctype        #
