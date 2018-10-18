@@ -11,6 +11,7 @@
 calendar     #
 Core         #
 ctype        #
+curl         #
 date         #
 dom          #
 exif         #
