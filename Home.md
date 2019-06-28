@@ -15,9 +15,9 @@ PHP-FPM即FastCGI进程管理器（php-FastCGI Process Manager)），它用来�
 
 CGI 执行过程：http>apache>php.ini>dll|so扩展>解析php>
 
-mod_php 执行过程：启动apache时，加载一次php.ini及扩展模块加载
+mod_php 执行过程：启动apache时，只加载一次php.ini及扩展模块加载，
 
-mod_fcgid 执行过程： 
+mod_fcgid/mod_fastcgi 执行过程： 
 
 php-fpm执行过程：
 
