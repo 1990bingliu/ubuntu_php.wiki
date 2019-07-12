@@ -7,6 +7,8 @@ apache调用php解析器，完成解析后，释放内存，是完全释放内�
 但是可以通过第三方插件，即扩展php插件，使php与mysql建立连接后，常驻内存。当再有新的http请求到来时，则可以直接复用内存中的mysql连接。
 或者使用php的 mysql库函数 即mysql_pconnect 长链接函数。
 
+所以php要想实现连接，确实不像java那样优雅
+
 ```
 
 
