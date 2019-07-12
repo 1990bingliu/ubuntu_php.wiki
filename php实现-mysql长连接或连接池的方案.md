@@ -1,4 +1,4 @@
-1. 会用mysql_pconnect 函数连接
+1. 使用mysql_pconnect 函数连接
 2. mysql -> my.cnf修改配置：
 ```
 [mysqld]
